@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+/WebCrawler/data/
+/minio-data/
+/minio-master/.env.local
+/ContentProcessor/.env.local
+/ContentProcessor/data/
+/Backend/data/
+/tests/.runs/

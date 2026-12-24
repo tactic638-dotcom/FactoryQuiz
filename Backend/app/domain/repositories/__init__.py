@@ -1,0 +1,8 @@
+from .base import IRepository as IRepository
+from .i_quiz_repository import IQuizRepository as IQuizRepository
+from .i_question_repository import IQuestionRepository as IQuestionRepository
+from .i_poll_repository import IPollRepository as IPollRepository
+from .i_poll_question_repository import IPollQuestionRepository as IPollQuestionRepository
+from .i_user_repository import IUserRepository as IUserRepository
+from .i_role_repository import IRoleRepository as IRoleRepository
+from .i_permission_repository import IPermissionRepository as IPermissionRepository

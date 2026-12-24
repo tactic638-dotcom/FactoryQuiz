@@ -1,0 +1,8 @@
+fastapi[standard]>=0.121,<1
+SQLAlchemy>=2.0,<2.1
+psycopg[binary]>=3.2,<4
+pgvector>=0.4,<1
+huey>=3,<4
+httpx>=0.28,<1
+boto3>=1.40,<2
+fastembed>=0.10,<1

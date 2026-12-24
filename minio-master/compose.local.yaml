@@ -1,0 +1,22 @@
+name: factoryquiz-storage
+
+services:
+  minio:
+    build:
+      context: .
+      dockerfile: Dockerfile.local
+    env_file: .env.local
+    ports:
+      - "127.0.0.1:9000:9000"
+      - "127.0.0.1:9001:9001"
+    volumes:
+      - type: bind
+        source: ../minio-data
+        target: /data
+        bind:
+          create_host_path: false
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1:9000/minio/health/ready"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
